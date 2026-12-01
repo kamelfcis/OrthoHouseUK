@@ -24,6 +24,7 @@ const Testimonials = lazy(() => import('./pages/Testimonials'))
 const Contact = lazy(() => import('./pages/Contact'))
 const Faqs = lazy(() => import('./pages/Faqs'))
 const FaqMedia = lazy(() => import('./pages/FaqMedia'))
+const Compliance = lazy(() => import('./pages/Compliance'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 const Login = lazy(() => import('./pages/admin/Login'))
 const Dashboard = lazy(() => import('./pages/admin/Dashboard'))
@@ -78,6 +79,7 @@ function App() {
               <Route path="/contact" element={<Contact />} />
               <Route path="/faqs" element={<Faqs />} />
               <Route path="/faqs/media" element={<FaqMedia />} />
+              <Route path="/compliance" element={<Compliance />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>

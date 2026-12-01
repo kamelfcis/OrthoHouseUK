@@ -36,7 +36,8 @@ export const footer = {
       links: [
         { name: 'About Us', path: '/about' },
         { name: 'FAQs', path: '/faqs' },
-        { name: 'Contact Us', path: '/contact' }
+        { name: 'Contact Us', path: '/contact' },
+        { name: 'Compliance and Corporate Governance', path: '/compliance' }
       ]
     }
   },

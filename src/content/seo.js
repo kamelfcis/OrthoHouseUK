@@ -70,6 +70,13 @@ export const pageSeo = {
     keywords:
       'OrthoHouse UK FAQ, orthopaedic supplier questions, NHS framework, MHRA medical devices'
   },
+  compliance: {
+    title: 'Compliance and Corporate Governance',
+    description:
+      'View OrthoHouse UK compliance and corporate governance documents, plus our accessibility statement.',
+    keywords:
+      'OrthoHouse UK compliance, corporate governance, company policies, accessibility statement, medical device compliance'
+  },
   notFound: {
     title: 'Page Not Found',
     description: 'The page you are looking for could not be found on OrthoHouse UK.',
