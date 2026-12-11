@@ -61,8 +61,8 @@ const Compliance = () => {
     return {
       heading: section.heading,
       paragraphs,
-      contactEmail: section.contactEmail,
-      contactEmailHref: section.contactEmailHref
+      contactEmail: section.contactEmail || compliancePage.contactEmail,
+      contactEmailHref: section.contactEmailHref || compliancePage.contactEmailHref
     }
   }
 

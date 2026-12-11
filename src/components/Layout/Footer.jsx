@@ -15,7 +15,13 @@ const Footer = () => {
     fetchVisibleSocialLinks('UK')
       .then((links) => {
         if (!cancelled && links?.length) {
-          setSocial(links)
+          setSocial(
+            links.map((item) =>
+              item.platform === 'email' || item.url?.startsWith('mailto:')
+                ? { ...item, url: contact.emailHref }
+                : item
+            )
+          )
         }
       })
       .catch((error) => {

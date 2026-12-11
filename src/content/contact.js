@@ -1,5 +1,7 @@
+import { publicEmail } from './site'
+
 const SHARED_CONTACT = {
-  email: 'infoUK@ortho-house.com',
+  email: publicEmail,
   phone: '+44 20 3368 3036',
   phoneDial: '+442033683036',
   hours: 'Monday to Friday, 9:00–17:00',
@@ -67,11 +69,9 @@ export const contactPage = {
   status: {
     success:
       'Thank you. Your message has been delivered to our UK team. We will respond shortly.',
-    sendError:
-      'Something went wrong while sending your message. Please try again or email infoUK@ortho-house.com.',
+    sendError: `Something went wrong while sending your message. Please try again or email ${publicEmail}.`,
     branchError:
       'We could not reach our contact service right now. Please try again shortly or email us directly.',
-    technicalError:
-      'We are experiencing technical issues connecting to our UK office. Please try again later or email infoUK@ortho-house.com.'
+    technicalError: `We are experiencing technical issues connecting to our UK office. Please try again later or email ${publicEmail}.`
   }
 }

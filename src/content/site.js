@@ -1,5 +1,9 @@
 export const siteName = 'ORTHOHOUSE UK'
 
+/** Canonical public OrthoHouse UK email — used by Footer, Contact, chat, SEO, and social links. */
+export const publicEmail = 'uk-info@ortho-house.com'
+export const publicEmailHref = `mailto:${publicEmail}`
+
 export const nav = {
   logoAlt: 'ORTHOHOUSE UK Logo',
   items: [
@@ -23,7 +27,7 @@ export const socialLinks = [
   { name: 'Instagram', icon: 'fab fa-instagram', url: 'https://www.instagram.com/ortho.house/' },
   { name: 'Snapchat', icon: 'fab fa-snapchat-ghost', url: 'https://www.snapchat.com/add/ortho.house1' },
   { name: 'TikTok', icon: 'fab fa-tiktok', url: 'https://www.tiktok.com/@ortho_house/' },
-  { name: 'Email', icon: 'fas fa-envelope', url: 'mailto:info@ortho-house.com' }
+  { name: 'Email', icon: 'fas fa-envelope', url: publicEmailHref }
 ]
 
 export const footer = {
@@ -45,8 +49,8 @@ export const footer = {
     title: 'Contact',
     phone: '+44 20 3368 3036',
     phoneHref: 'tel:+442033683036',
-    email: 'info@ortho-house.com',
-    emailHref: 'mailto:info@ortho-house.com',
+    email: publicEmail,
+    emailHref: publicEmailHref,
     addressLines: ['2 Kingdom Street, London, W2 6BD']
   },
   social: socialLinks

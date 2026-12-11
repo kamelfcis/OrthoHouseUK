@@ -1,3 +1,5 @@
+import { publicEmail } from './site'
+
 export const chatUi = {
   welcome:
     'Hello! I\'m the ORTHOHOUSE UK assistant.\nAsk me about our pages, product categories, specific products, blog posts, or how to contact our team.',
@@ -15,7 +17,7 @@ export const chatUi = {
 export const chatContact = `Reach the ORTHOHOUSE UK team here:
 - Address: 2 Kingdom St, W2 6BD London
 - Phone: +44 20 3368 3036 (Mon–Fri, 9 a.m.–5 p.m.)
-- Email: infoUK@ortho-house.com
+- Email: ${publicEmail}
 - Contact form: /contact`
 
 export const chatBlog = `Explore clinical insights, product updates, and industry news on our Blog page:
@@ -95,7 +97,7 @@ Visit /about to learn more, or /contact to discuss your specific requirements.`
     response: `Ready to connect? You can:
 - Use the Contact page form at /contact
 - Call us at +44 20 3368 3036 (Mon–Fri, 9 a.m.–5 p.m.)
-- Email us at infoUK@ortho-house.com
+- Email us at ${publicEmail}
 - Visit our London office at 2 Kingdom St, W2 6BD London 
 
 Our team will follow up promptly to arrange a consultation.`

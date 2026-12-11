@@ -114,7 +114,7 @@ FROM (
     (
       'general',
       'Where is ORTHOHOUSE UK based, and how do I get in touch?',
-      'Our London office is at 2 Kingdom Street, W2 6BD. Call +44 20 3368 3036 or email info@ortho-house.com. You can also use the contact form on our website — we aim to respond within one working day.',
+      'Our London office is at 2 Kingdom Street, W2 6BD. Call +44 20 3368 3036 or email uk-info@ortho-house.com. You can also use the contact form on our website — we aim to respond within one working day.',
       4
     ),
     (

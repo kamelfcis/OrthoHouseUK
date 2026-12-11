@@ -91,7 +91,7 @@ export function buildPortfolioEmailHtml(options: PortfolioEmailOptions): string 
                     <p style="margin:0;font-size:14px;line-height:1.6;color:#64748b;">
                       <a href="${WEBSITE_URL}" style="color:${BRAND_BLUE};text-decoration:none;font-weight:600;">orthohouseuk.com</a>
                       &nbsp;·&nbsp;
-                      <a href="mailto:info@ortho-house.com" style="color:${BRAND_BLUE};text-decoration:none;">info@ortho-house.com</a>
+                      <a href="mailto:uk-info@ortho-house.com" style="color:${BRAND_BLUE};text-decoration:none;">uk-info@ortho-house.com</a>
                     </p>
                   </td>
                 </tr>

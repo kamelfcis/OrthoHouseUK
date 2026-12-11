@@ -1,3 +1,5 @@
+import { publicEmail } from './site'
+
 export const defaultSeo = {
   siteName: 'OrthoHouse UK — Orthopaedic Medical Devices',
   title: 'OrthoHouse UK — Orthopaedic Implants & Trauma Systems for Surgeons & Hospitals',
@@ -38,7 +40,7 @@ export const pageSeo = {
   contact: {
     title: 'Contact Us',
     description:
-      'Contact OrthoHouse UK for product enquiries, clinical consultations, and partnership discussions. London: 2 Kingdom Street, W2 6BD. Call +44 20 3368 3036.',
+      `Contact OrthoHouse UK for product enquiries, clinical consultations, and partnership discussions. London: 2 Kingdom Street, W2 6BD. Email ${publicEmail} or call +44 20 3368 3036.`,
     keywords:
       'contact OrthoHouse UK, orthopaedic product enquiry, hospital supplier contact, London medical device distributor'
   },

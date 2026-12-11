@@ -1,4 +1,4 @@
-import { socialLinks as defaultSocialLinks } from '../content/site'
+import { socialLinks as defaultSocialLinks, publicEmailHref } from '../content/site'
 
 /** @typedef {'linkedin'|'facebook'|'twitter'|'youtube'|'instagram'|'snapchat'|'tiktok'|'email'} SocialPlatform */
 
@@ -51,7 +51,7 @@ export const mapSocialRowsToFooterLinks = (rows) => {
         platform: row.platform,
         name: meta.name,
         icon: meta.icon,
-        url: row.url,
+        url: row.platform === 'email' ? publicEmailHref : row.url,
       }
     })
 }

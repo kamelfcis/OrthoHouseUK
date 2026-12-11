@@ -34,7 +34,7 @@ DEFAULT_LINKS = [
     ("instagram", "https://www.instagram.com/ortho.house/", 5),
     ("snapchat", "https://www.snapchat.com/add/ortho.house1", 6),
     ("tiktok", "https://www.tiktok.com/@ortho_house/", 7),
-    ("email", "mailto:info@ortho-house.com", 8),
+    ("email", "mailto:uk-info@ortho-house.com", 8),
 ]
 
 

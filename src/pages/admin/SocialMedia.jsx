@@ -7,6 +7,7 @@ import {
   mergeSocialRowsWithDefaults,
 } from '../../lib/socialLinks'
 import { invalidatePublicCache } from '../../lib/invalidatePublicCache'
+import { publicEmailHref } from '../../content/site'
 import toast from 'react-hot-toast'
 import './SocialMedia.css'
 
@@ -210,7 +211,7 @@ const SocialMedia = () => {
                       onChange={(e) => updateLink(link.platform, 'url', e.target.value)}
                       placeholder={
                         link.platform === 'email'
-                          ? 'mailto:info@ortho-house.com'
+                          ? publicEmailHref
                           : 'https://'
                       }
                     />

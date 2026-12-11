@@ -1,5 +1,6 @@
 // SEO data and structured data generators
 import { defaultSeo } from '../content/seo'
+import { publicEmail } from '../content/site'
 
 const PRODUCTION_SITE_URL = 'https://orthohouseuk.com'
 
@@ -24,10 +25,12 @@ export const generateOrganizationSchema = (branchData) => {
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: branchData?.companyInfo?.phone || '',
+      email: publicEmail,
       contactType: 'Customer Service',
       areaServed: branchData?.branch?.country || 'UK',
       availableLanguage: ['English']
     },
+    email: publicEmail,
     sameAs: [
       // Add social media links if available
     ]
@@ -155,6 +158,7 @@ export const generateLocalBusinessSchema = (branchData) => {
     image: `${siteUrl}/assets/images/logo.png`,
     url: siteUrl,
     telephone: branchData?.companyInfo?.phone || '',
+    email: publicEmail,
     address: {
       '@type': 'PostalAddress',
       streetAddress: branchData?.branch?.address || '',

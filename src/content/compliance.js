@@ -13,9 +13,13 @@
  * Only entries with a non-empty pdfPath are shown on the page.
  */
 
+import { publicEmail, publicEmailHref } from './site'
+
 export const compliancePage = {
   pageTitle: 'Compliance and Corporate Governance',
   introText: 'Click on buttons below to view.',
+  contactEmail: publicEmail,
+  contactEmailHref: publicEmailHref,
   documents: [
     {
       id: 'carbon-reduction-plan',
