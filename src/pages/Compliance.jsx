@@ -80,61 +80,56 @@ const Compliance = () => {
       />
 
       <header className="compliance-hero" aria-labelledby="compliance-hero-heading">
-        <div className="compliance-hero__overlay" aria-hidden="true" />
-        <div className="compliance-hero__grain" aria-hidden="true" />
-        <div className="compliance-hero__bleed" aria-hidden="true" />
         <div className="container compliance-hero__content">
-          <div className="compliance-hero__copy">
-            <p className="compliance-hero__eyebrow">Corporate governance</p>
-            <h1 id="compliance-hero-heading">{pageTitle}</h1>
-          </div>
+          <h1 id="compliance-hero-heading">{pageTitle}</h1>
         </div>
       </header>
 
       <section className="compliance-body" aria-label="Compliance documents and statements">
         <div className="compliance-body__grid">
           <div className="compliance-body__documents">
-            <div className="compliance-body__documents-inner">
-              <p className="compliance-body__label">Documents</p>
-              <p className="compliance-body__intro">{introText}</p>
+            <p className="compliance-body__intro">{introText}</p>
 
-              {documents.length === 0 ? (
-                <p className="compliance-body__message">
-                  Compliance documents will appear here once they are added.
-                </p>
-              ) : (
-                <div className="compliance-body__list">
-                  {documents.map((document) => (
-                    <a
-                      className="compliance-body__link"
-                      key={document.id}
-                      href={document.pdfPath.trim()}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`${document.label} (opens PDF in a new tab)`}
-                    >
+            {documents.length === 0 ? (
+              <p className="compliance-body__message">
+                Compliance documents will appear here once they are added.
+              </p>
+            ) : (
+              <div className="compliance-body__list">
+                {documents.map((document) => (
+                  <a
+                    className="compliance-body__link"
+                    key={document.id}
+                    href={document.pdfPath.trim()}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${document.label} (opens PDF in a new tab)`}
+                  >
+                    <i
+                      className="fas fa-file-pdf compliance-body__link-icon"
+                      aria-hidden="true"
+                    />
+                    <span className="compliance-body__link-label">
                       {document.label}
-                    </a>
-                  ))}
-                </div>
-              )}
-            </div>
+                    </span>
+                  </a>
+                ))}
+              </div>
+            )}
           </div>
 
           {statementSections.length > 0 ? (
             <div className="compliance-body__statements">
-              <div className="compliance-body__statements-panel">
-                {statementSections.map((section, index) => (
-                  <ComplianceStatement
-                    key={section.heading}
-                    heading={section.heading}
-                    paragraphs={section.paragraphs}
-                    contactEmail={section.contactEmail}
-                    contactEmailHref={section.contactEmailHref}
-                    headingId={`compliance-statement-heading-${index}`}
-                  />
-                ))}
-              </div>
+              {statementSections.map((section, index) => (
+                <ComplianceStatement
+                  key={section.heading}
+                  heading={section.heading}
+                  paragraphs={section.paragraphs}
+                  contactEmail={section.contactEmail}
+                  contactEmailHref={section.contactEmailHref}
+                  headingId={`compliance-statement-heading-${index}`}
+                />
+              ))}
             </div>
           ) : null}
         </div>
